@@ -54,6 +54,7 @@ coverage.xml
 .settings/
 *.sublime-project
 *.sublime-workspace
+node_modules/
 
 # Jupyter notebooks
 .ipynb_checkpoints
